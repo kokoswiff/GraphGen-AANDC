@@ -1,0 +1,45 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# --- VSCode/PyCharm, etc ---
+.vscode/
+.idea/
+
+# --- Données locales/backup ---
+*.bak
+*.log
+*.tmp
+
+# --- Fichiers Excel/données personnelles ---
+data/
+!data/*.xlsx # <-- si tu veux garder les modèles vides, sinon retire cette ligne
+
+# --- Fichiers de configuration sensibles ---
+config/config.json
+app/ressources/drive/credentials.json
+secret.py
+
+# --- Fichiers générés ---
+graph_html/
+arbo.txt
+arborescence.txt
+liste_pb.txt
+rapport_secrets.txt
+
+# --- Installateur et scripts ---
+setup.iss
+
+# --- Windows ---
+Thumbs.db
+Desktop.ini

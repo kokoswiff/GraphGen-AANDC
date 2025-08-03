@@ -1,0 +1,223 @@
+QMainWindow, QWidget {
+    background-color: #f7fafd;
+    color: #23293b;
+}
+
+/* --- TITRES --- */
+QLabel { color: #344055; }
+QLabel[objectName="MainTitle"] { color: #3087c3; }
+QLabel[objectName="SubTitle"] { color: #54aee9; }
+QLabel#StatusLabel { color: #3087c3; }
+
+/* --- CARDS --- */
+QFrame {
+    background: #ffffff;
+    border: 1.5px solid #e0e7ef;
+}
+QFrame:hover {
+    border: 2px solid #3087c3;
+    background: #f1f7fc;
+}
+
+/* --- QScrollArea --- */
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+/* --- INPUTS --- */
+QLineEdit {
+    background: #f4f7fa;
+    border: 1.3px solid #b2bdd6;
+    color: #23293b;
+}
+QLineEdit:focus {
+    border: 2px solid #3087c3;
+    background: #eaf4fb;
+}
+QLineEdit[readOnly="true"] {
+    color: #9098b6;
+    background: #f4f7fa;
+    border-style: dashed;
+}
+
+/* --- BOUTONS --- */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #e4f0fb, stop:1 #9ed7fb);
+    color: #3087c3;
+    border: 1.5px solid #b2bdd6;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #54aee9, stop:1 #eaf4fb);
+    color: #19517d;
+    border: 2px solid #3087c3;
+}
+
+/* --- CHECKBOX --- */
+QCheckBox { color: #476b8e; }
+QCheckBox::indicator {
+    background: #f4f7fa;
+    border: 1.5px solid #54aee9;
+}
+QCheckBox::indicator:checked {
+    background: #54aee9;
+    border: 1.5px solid #3087c3;
+}
+
+/* --- PROGRESS BAR --- */
+QProgressBar {
+    background: #f0f4fa;
+    color: #3087c3;
+}
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #54aee9, stop:1 #b2bdd6);
+}
+
+/* --- COMBOBOX --- */
+QComboBox {
+    background: #f4f7fa;
+    color: #3087c3;
+    border: 1.5px solid #b2bdd6;
+}
+QComboBox:hover, QComboBox:focus {
+    border: 2px solid #3087c3;
+    background: #eaf4fb;
+}
+QComboBox::drop-down { background: #eaf4fb; }
+QComboBox QAbstractItemView {
+    background: #f7fafd;
+    color: #3087c3;
+    selection-background-color: #e4f0fb;
+    selection-color: #23293b;
+}
+
+/* --------- SCROLLBAR PRO --------- */
+QScrollBar:vertical {
+    background: transparent;
+    width: 15px;
+    margin: 8px 2px 8px 2px;
+    border-radius: 7px;
+}
+QScrollBar::handle:vertical {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #54aee9, stop:1 #e4f0fb);
+    border-radius: 7px;
+    min-height: 38px;
+    border: 2px solid #b2bdd6;
+}
+QScrollBar::handle:vertical:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #3087c3, stop:1 #b2bdd6);
+    border: 2px solid #3087c3;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+    height: 0px;
+}
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
+    width: 0px; height: 0px;
+}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+QScrollBar:horizontal {
+    background: transparent;
+    height: 15px;
+    margin: 2px 8px 2px 8px;
+    border-radius: 7px;
+}
+QScrollBar::handle:horizontal {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #54aee9, stop:1 #e4f0fb);
+    border-radius: 7px;
+    min-width: 38px;
+    border: 2px solid #b2bdd6;
+}
+QScrollBar::handle:horizontal:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #3087c3, stop:1 #b2bdd6);
+    border: 2px solid #3087c3;
+}
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    background: none;
+    width: 0px;
+}
+QScrollBar::left-arrow:horizontal, QScrollBar::right-arrow:horizontal {
+    width: 0px; height: 0px;
+}
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: none;
+}
+
+/* ============ UNIQUEMENT POUR LES ONGLETES RENSEIGNER DONNEES ============ */
+
+RenseignerDonneesWidget QTabBar::tab {
+    background: #f4f7fa;
+    color: #3087c3;
+    border: 1.3px solid #e0e7ef;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+RenseignerDonneesWidget QTabBar::tab:selected {
+    background: #ffffff;
+    color: #3087c3;
+    border-bottom: 2.5px solid #3087c3;
+}
+RenseignerDonneesWidget QTabBar::tab:hover {
+    background: #eaf4fb;
+    color: #54aee9;
+}
+RenseignerDonneesWidget QTabWidget::pane {
+    border-radius: 10px 10px 0 0;
+    border: 1.5px solid #e0e7ef;
+    background: #ffffff;
+}
+RenseignerDonneesWidget QLabel.OngletLabel { color: #3087c3; }
+RenseignerDonneesWidget QGroupBox::title { color: #3087c3; background: transparent; }
+RenseignerDonneesWidget QTabWidget QLineEdit,
+RenseignerDonneesWidget QTabWidget QPushButton,
+RenseignerDonneesWidget QTabWidget QComboBox {
+    color: #23293b;
+    background: #f4f7fa;
+    border: 1.3px solid #b2bdd6;
+}
+RenseignerDonneesWidget QTabWidget QLineEdit:focus {
+    border: 2px solid #3087c3;
+    background: #eaf4fb;
+    color: #19517d;
+}
+RenseignerDonneesWidget QTabWidget QLineEdit[readOnly="true"] {
+    color: #9098b6;
+    background: #f4f7fa;
+    font-weight: bold;
+    border-style: dashed;
+}
+
+/* ================= SPINNER & LOADER THEME (BLUE SKY LIGHT) ===================== */
+
+/* Overlay : fond blanc bleuté très doux, quasi opaque */
+#SpinnerOverlay {
+    background: rgba(244, 247, 250, 0.99);   /* #f4f7fa très opaque */
+    border-radius: 18px;
+    border: 1.8px solid #b2bdd6;
+    /* box-shadow : 0 8px 32px 0 rgba(48, 135, 195, 0.08); */
+}
+
+/* Label du spinner (texte de chargement) */
+#SpinnerOverlay QLabel#SpinnerOverlayLabel {
+    color: #3087c3;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    background: transparent;
+}
+
+/* Loader barre fond */
+#IndeterminateBarLoader {
+    background: #f0f4fa;   /* même couleur que ProgressBar */
+    border-radius: 9px;
+}
+
+/* Loader barre avant (progression animée) */
+#IndeterminateBarLoader::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #54aee9, stop:1 #b2bdd6);
+    border-radius: 9px;
+}
+
+/* ================= FIN SPINNER THEME ===================== */

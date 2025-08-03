@@ -1,0 +1,238 @@
+QMainWindow, QWidget {
+    background-color: #1c2322;
+    color: #d7ffd9;
+}
+
+/* Titres */
+QLabel { color: #c7ffe4; }
+QLabel[objectName="MainTitle"] { color: #34e89e; }
+QLabel[objectName="SubTitle"] { color: #43e97b; }
+QLabel#StatusLabel { color: #43e97b; }
+
+/* Cards */
+QFrame {
+    background: #212c24;
+    border: 1.4px solid #33f0b6;
+}
+QFrame:hover {
+    border: 1.9px solid #43e97b;
+    background: #1b2b20;
+}
+
+/* QScrollArea */
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+/* Inputs */
+QLineEdit {
+    background: #182720;
+    border: 1.4px solid #33f0b6;
+    color: #a9ffc5;
+}
+QLineEdit:focus {
+    border: 1.9px solid #43e97b;
+    background: #23342c;
+    color: #c6ffd3;
+}
+QLineEdit[readOnly="true"] {
+    color: #7affb3;
+    background: #263e2d;
+    border-style: dashed;
+}
+
+/* Boutons */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #22e38c, stop:1 #225646);
+    color: #e9fff0;
+    border: 1.5px solid #3beaa0;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #15603b, stop:1 #49ffb1);
+    color: #ffffff;
+    border: 2px solid #43e97b;
+}
+
+/* Checkbox */
+QCheckBox { color: #59efaf; }
+QCheckBox::indicator {
+    background: #22392b;
+    border: 1.4px solid #43e97b;
+}
+QCheckBox::indicator:checked {
+    background: #43e97b;
+    border: 1.4px solid #77ffbe;
+}
+
+/* ProgressBar */
+QProgressBar { background: #183223; color: #abffdc; }
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #34e89e, stop:1 #43e97b);
+}
+
+/* Combobox */
+QComboBox {
+    background: #263e2d;
+    color: #43e97b;
+    border: 1.4px solid #43e97b;
+}
+QComboBox:hover, QComboBox:focus {
+    border: 1.8px solid #36e6a7;
+    background: #243829;
+}
+QComboBox::drop-down {
+    background: #203927;
+}
+QComboBox QAbstractItemView {
+    background: #22392b;
+    color: #43e97b;
+    selection-background-color: #36e6a7;
+    selection-color: #152c21;
+}
+
+/* Scrollbar Night Matrix */
+QScrollBar:vertical {
+    background: transparent;
+    width: 15px;
+    margin: 8px 2px 8px 2px;
+    border-radius: 8px;
+}
+QScrollBar::handle:vertical {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #34e89e, stop:1 #1e88b7
+    );
+    border-radius: 8px;
+    min-height: 38px;
+    border: 2px solid #33f0b6;
+}
+QScrollBar::handle:vertical:hover {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #43e97b, stop:1 #14c475
+    );
+    border: 2px solid #43e97b;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+    height: 0px;
+}
+QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical {
+    width: 0px;
+    height: 0px;
+}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 15px;
+    margin: 2px 8px 2px 8px;
+    border-radius: 8px;
+}
+QScrollBar::handle:horizontal {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #34e89e, stop:1 #1e88b7
+    );
+    border-radius: 8px;
+    min-width: 38px;
+    border: 2px solid #33f0b6;
+}
+QScrollBar::handle:horizontal:hover {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:1,
+        stop:0 #43e97b, stop:1 #14c475
+    );
+    border: 2px solid #43e97b;
+}
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    background: none;
+    width: 0px;
+}
+QScrollBar::left-arrow:horizontal, QScrollBar::right-arrow:horizontal {
+    width: 0px;
+    height: 0px;
+}
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: none;
+}
+
+/* =========== UNIQUEMENT POUR LES ONGLETS RENSEIGNER DONNEES =========== */
+
+RenseignerDonneesWidget QTabBar::tab {
+    background: #1b2b20;
+    color: #43e97b;
+    border: 1.2px solid #33f0b6;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+RenseignerDonneesWidget QTabBar::tab:selected {
+    background: #23342c;
+    color: #36e6a7;
+    border-bottom: 2.5px solid #43e97b;
+}
+RenseignerDonneesWidget QTabBar::tab:hover {
+    background: #253c2a;
+    color: #7affb3;
+}
+RenseignerDonneesWidget QTabWidget::pane {
+    border-radius: 10px 10px 0 0;
+    border: 1.4px solid #33f0b6;
+    background: #182720;
+}
+RenseignerDonneesWidget QLabel.OngletLabel { color: #6cf0ae; }
+RenseignerDonneesWidget QGroupBox::title { color: #3cebb0; background: transparent; }
+RenseignerDonneesWidget QTabWidget QLineEdit,
+RenseignerDonneesWidget QTabWidget QPushButton,
+RenseignerDonneesWidget QTabWidget QComboBox {
+    color: #a9ffc5;
+    background: #182720;
+    border: 1.4px solid #33f0b6;
+}
+RenseignerDonneesWidget QTabWidget QLineEdit:focus {
+    border: 1.9px solid #43e97b;
+    background: #23342c;
+    color: #36e6a7;
+}
+RenseignerDonneesWidget QTabWidget QLineEdit[readOnly="true"] {
+    color: #43e97b;
+    background: #263e2d;
+    font-weight: bold;
+    border-style: dashed;
+}
+
+/* ================= SPINNER & LOADER THEME (NIGHT MATRIX) ===================== */
+
+/* Overlay : fond vert foncé très opaque pour bien ressortir sur #1c2322 */
+#SpinnerOverlay {
+    background: rgba(27, 43, 32, 0.985);   /* #1b2b20, opacité quasi totale */
+    border-radius: 18px;
+    border: 1.8px solid #33f0b6;
+    /* box-shadow (option) : 0 8px 32px 0 rgba(52, 232, 158, 0.15); */
+}
+
+/* Label du spinner (texte de chargement) */
+#SpinnerOverlay QLabel#SpinnerOverlayLabel {
+    color: #43e97b;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    background: transparent;
+}
+
+/* Loader barre fond */
+#IndeterminateBarLoader {
+    background: #183223;     /* cohérent avec QProgressBar */
+    border-radius: 9px;
+}
+
+/* Loader barre avant (progression animée) */
+#IndeterminateBarLoader::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #34e89e, stop:1 #43e97b);
+    border-radius: 9px;
+}
+
+/* ================= FIN SPINNER THEME ===================== */
