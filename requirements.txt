@@ -3,7 +3,7 @@ pandas==2.1.4
 numpy==1.26.4
 PyQt5==5.15.11
 openpyxl==3.1.5
-requests==2.32.4
+requests==2.33.0
 pywin32==310 ; sys_platform == 'win32'
 
 # Google Sheets & Drive API
